@@ -81,4 +81,3 @@ pkill -f RAN_logging
 - Throughput is not rate-capped. Expect high data use on cellular SIMs.
 - 5G is non-standalone: NR attaches only while traffic is flowing, so RAN logged without throughput running will mostly show LTE only.
 - RAN logs about 0.8–0.9 samples/s (5G) and 0.6–0.85 samples/s (4G), slightly fewer than throughput and delay; streams are aligned in post-processing.
-- The modem's Wi-Fi should be off during runs.
