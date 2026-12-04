@@ -14,7 +14,7 @@ Logs throughput, delay and RAN/GPS for the 4G, 5G and Starlink links.
 
 - Python 3
 - `iperf3` installed on the Pi
-- An iperf3 server running on `129.237.161.212` for each throughput port, e.g. `iperf3 -s -p 5201 -D`
+- An iperf3 server running on `X.X.X.212` for each throughput port, e.g. `iperf3 -s -p 5201 -D`
 - The Pi's clock synced before logging (`timedatectl` → `System clock synchronized: yes`)
 - Each link's traffic routed through its own modem
 
@@ -76,7 +76,7 @@ pkill -f RAN_logging
 
 ## Notes
 
-- The server address `129.237.161.212` is the default in both throughput and delay scripts. Add `-s <IP>` only if the server changes.
+- The server address `X.X.X.212` is the default in both throughput and delay scripts. Add `-s <IP>` only if the server changes.
 - The iperf3 server accepts one client per port. Do not test the port (or run a separate iperf3) right before starting the throughput logger, or the server resets the connection. The loggers retry automatically if the connection drops.
 - Throughput is not rate-capped. Expect high data use on cellular SIMs.
 - 5G is non-standalone: NR attaches only while traffic is flowing, so RAN logged without throughput running will mostly show LTE only.
