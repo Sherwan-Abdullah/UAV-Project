@@ -122,7 +122,7 @@ Install the tools and the Python environment:
 ```bash
 sudo apt update
 sudo apt install -y iperf3 iputils-arping traceroute curl
-python3 -m venv ~/venv-airscope
+python3 -m venv ~/venv-airscope   # or any env that you may activate
 source ~/venv-airscope/bin/activate
 pip install telnetlib3 nest_asyncio
 ```
@@ -130,7 +130,7 @@ pip install telnetlib3 nest_asyncio
 Copy the three scripts into one folder:
 
 ```bash
-mkdir -p ~/AirScopeData/OnePiLoggingCodes
+mkdir -p ~/AirScopeData/OnePiLoggingCodes   # Any folder on the Pi
 # copy throughput_logging_v1.py, delay_logging_v1.py, RAN_logging_v1.py into it
 ls ~/AirScopeData/OnePiLoggingCodes
 ```
