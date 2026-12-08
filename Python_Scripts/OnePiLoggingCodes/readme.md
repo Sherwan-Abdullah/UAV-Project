@@ -346,9 +346,22 @@ Ports 5202, 6202, 7202 (delay) only need to be open in the firewall; nothing lis
 **Get the three public IPs and send them to the server admin to open the ports (5G → 5201, 5202 · 4G → 6201, 6202 · Starlink → 7201, 7202). They can change between runs** (modem reconnect, new SIM).
 
 ```bash
-for s in 192.168.168.250 192.168.169.250 192.168.1.250; do echo "$s: $(curl -s --interface $s ifconfig.me)  $(curl -s --interface $s ipinfo.io/org)"; done
+for L in "5G:192.168.168.250:5201,5202" "4G:192.168.169.250:6201,6202" "Starlink:192.168.1.250:7201,7202"; do
+  n=${L%%:*}; r=${L#*:}; s=${r%%:*}; p=${r#*:}
+  echo "$n ($s): public IP $(curl -s --interface $s ifconfig.me)  $(curl -s --interface $s ipinfo.io/org)  -> ports $p"
+done
 ```
-
+ 
+The output looks like this (your IPs will differ):
+ 
+```
+5G (192.168.168.250): public IP 12.75.117.133  AS7018 AT&T Enterprises, LLC  -> ports 5201,5202
+4G (192.168.169.250): public IP 174.213.208.82  AS6167 Verizon Business  -> ports 6201,6202
+Starlink (192.168.1.250): public IP 153.66.251.55  AS14593 Space Exploration Technologies Corporation  -> ports 7201,7202
+```
+ 
+Send these three lines to the server admin.
+ 
 The three IPs must be different, and the network names should match each modem's carrier (e.g. AT&T for 5G, Verizon for 4G, SpaceX for Starlink). If two show the same carrier unexpectedly, check which SIM is in which modem.
 
 Then:
