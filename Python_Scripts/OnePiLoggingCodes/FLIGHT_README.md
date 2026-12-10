@@ -156,6 +156,8 @@ A single `0.000` second on a weak link is normal. Many zero rows, or `lost` goin
 
 Disk space: `df -h /` (a run uses about 10 MB per hour).
 
+> **Before takeoff: disconnect every other device from the Starlink Wi-Fi** (laptops, phones, tablets, anything). Not the Pi: it's on the Starlink cable and stays connected. Any other device on that Wi-Fi shares the same Starlink link and changes the Starlink measurements.
+
 ## Step 6. Stop, summarise, shut down
 
 In the terminal from Step 4:
