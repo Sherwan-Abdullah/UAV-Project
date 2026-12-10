@@ -2,7 +2,7 @@
 
 This Pi logs **5G, 4G and Starlink at the same time**. The network is already set up. Everything below is run in a terminal **on the Pi, with a monitor and keyboard attached**, and every step has been tested on this Pi. Follow the steps in order. If something fails, see **Troubleshooting** at the end.
 
-**This README assumes the links (`5g-link`, `4g-link`, `sl-link`) are already set up on the Pi. If you are starting from scratch, follow `xyz.md` first.**
+**This README assumes the links (`5g-link`, `4g-link`, `sl-link`) are already set up on the Pi. If you are starting from scratch, follow `onePireadme.md` first.**
 
 | | |
 |---|---|
