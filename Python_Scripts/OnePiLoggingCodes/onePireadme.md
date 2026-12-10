@@ -1,5 +1,7 @@
 # UAV AirScope – One Raspberry Pi, 4G + 5G + Starlink at the same time
 
+**Follow this only for the first time setting up a new PI, For running the codes and once the setup is done look into FLIGHT_readme.md**
+
 Logs throughput, delay and RAN/GPS for the 4G, 5G and Starlink links **at the same time from one Raspberry Pi**. Each modem is on its own Ethernet port of the Pi, the Pi has a fixed (static) address on each port, and policy routing sends each logger out through its own modem, chosen by the address the logger sends from (`--bind`).
 
 Follow the sections in order. **On a Pi that was used before, start with STEP 0** to remove old settings. Sections 1–6 are done once; sections 7–9 are done for every run.
